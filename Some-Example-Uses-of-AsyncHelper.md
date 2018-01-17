@@ -54,7 +54,7 @@ AsyncSupplier.submitSupplierForSingleAccess(() -> getMethodParam3(arg5, arg6), "
 //Following can be in the same thread or a different thread
 Optional<String> aResult = AsyncSupplier.waitAndGetFromSupplier(String.class, "a");
 Optional<Integer> bResult = AsyncSupplier.waitAndGetFromSupplier(Integer.class, "b");
-Optional<Object> cResult = AsyncSupplier.waitAndGetFromSupplier(Object.class, "b");
+Optional<Object> cResult = AsyncSupplier.waitAndGetFromSupplier(Object.class, "c");
 
  myBigMethod(aResult.get(),bResult.get(),cResult.get());
 ```

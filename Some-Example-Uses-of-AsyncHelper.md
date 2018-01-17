@@ -1,4 +1,4 @@
-If it is desired to run a set of method calls or code blocks asynchronously, the [AsynHelper](https://github.com/loganathan001/AsyncHelper) library includes an useful helper method [AsyncTask](https://github.com/loganathan001/AsyncHelper/blob/master/Project/asynchelper/src/main/java/org/vishag/async/AsyncTask.java).submitTasks as in below snippet.
+If it is desired to run a set of method calls or code blocks asynchronously, the **[AsynHelper](https://github.com/loganathan001/AsyncHelper)** library includes an useful helper method **[AsyncTask](https://github.com/loganathan001/AsyncHelper/blob/master/Project/asynchelper/src/main/java/org/vishag/async/AsyncTask.java).submitTasks** as in below snippet.
 
 ```
 AsyncTask.submitTasks(
@@ -10,9 +10,9 @@ AsyncTask.submitTasks(
           }
     );
 ```
-If it is desired to wait till all asynchronous codes are completed running, the AsyncTask.submitTasksAndWait varient can be used.
+If it is desired to wait till all asynchronous codes are completed running, the **AsyncTask.submitTasksAndWait** varient can be used.
 
-Also if it is desired to obtain a return value from each of the asynchronous method call or code block, the [AsyncSupplier](https://github.com/loganathan001/AsyncHelper/blob/master/Project/asynchelper/src/main/java/org/vishag/async/AsyncSupplier.java).submitSuppliers can be used so that the result can be then obtained by from the result suppliers array returned by the method. Below is the sample snippet:
+Also if it is desired to obtain a return value from each of the asynchronous method call or code block, the **[AsyncSupplier](https://github.com/loganathan001/AsyncHelper/blob/master/Project/asynchelper/src/main/java/org/vishag/async/AsyncSupplier.java).submitSuppliers** can be used so that the result can be then obtained by from the result suppliers array returned by the method. Below is the sample snippet:
 
 ```
 Supplier<Object>[] resultSuppliers = 

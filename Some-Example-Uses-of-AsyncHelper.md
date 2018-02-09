@@ -1,4 +1,4 @@
-If it is desired to run a set of method calls or code blocks asynchronously, the **[AsynHelper](https://github.com/loganathan001/AsyncHelper)** library includes an useful helper method **[AsyncTask](https://github.com/loganathan001/AsyncHelper/blob/master/Project/asynchelper/src/main/java/org/vishag/async/AsyncTask.java).submitTasks** as in below snippet.
+If it is desired to run a set of method calls or code blocks asynchronously, the **[Asyn-Helper](https://github.com/loganathan001/AsyncHelper)** library includes an useful helper method **[AsyncTask](https://github.com/loganathan001/AsyncHelper/blob/master/Project/asynchelper/src/main/java/org/vishag/async/AsyncTask.java).submitTasks** as in below snippet.
 
 ```
 AsyncTask.submitTasks(
